@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Station | Games</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon shortcut" href="./icon.png" type="image/png" />
+  </head>
+  <body>
+    <div class="red-bar">
+      <div class="bar-logo">
+        <img class="red-logo" src="icon.png" alt="logo" height="32px" />
+      </div>
+      <div class="bar-menu">
+        <a href="./index.html">Menu</a>
+        <a href="gamePage.html" class="selected">Games</a>
+      </div>
+      <div class="bar-button">
+        <button onclick="electron.Minimize()">-</button>
+        <button onclick="electron.Maximize()">o</button>
+        <button onclick="electron.Close()">x</button>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins");
+
+* {
+  font-family: "Poppins", sans-serif;
+  font-size: 12pt;
+  font-weight: 400;
+}
+
+body {
+  background: #171a21;
+  height: 600px;
+  margin: 0;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+div.bar {
+  align-items: center;
+  background: linear-gradient(#1b2838, #171a21);
+  display: flex;
+  height: 48px;
+  padding: 0 16px;
+  position: sticky;
+  top: 0;
+  -webkit-app-region: drag;
+}
+
+div.bar-logo {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+div.bar-menu {
+  display: flex;
+  gap: 32px;
+  flex: 1;
+  margin: 0 32px;
+}
+
+div.bar-menu a {
+  color: #c7d5e0;
+  display: block;
+  text-decoration: none;
+  -webkit-app-region: no-drag;
+}
+
+div.bar-menu a:hover {
+  color: #66c0f4;
+  cursor: pointer;
+}
+
+div.bar-button button {
+  background: transparent;
+  border: none;
+  color: #c7d5e0;
+  height: 32px;
+  width: 32px;
+
+  -webkit-app-region: no-drag;
+}
+
+div.bar-button button:hover {
+  background: #66c0f4;
+  color: #171a21;
+  cursor: pointer;
+}
+
+div.principal {
+  padding: 32px 0;
+}
+
+div.principal-sales {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin: 0 auto;
+  width: 800px;
+}
+
+div.sale div {
+  color: #c7c7c7;
+}
+
+div.sale div span {
+  background: #4c6b22;
+  color: #beee10;
+  padding: 0 8px;
+}
+
+div.sale div a {
+  background: #2a475e;
+  color: #c7d5e0;
+  padding: 0 8px;
+}
+
+div.sale img {
+  height: 240px;
+  object-fit: cover;
+  width: 240px;
+}
+
+div.red-bar {
+  background: linear-gradient(#381b1b, #171a21);
+}
+
+img.red-logo {
+  filter: hue-rotate(120deg);
+}
+
+a.selected {
+  color: #fff;
+}
