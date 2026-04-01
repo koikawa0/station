@@ -121,3 +121,27 @@ img.red-logo {
 a.selected {
   color: #fff;
 }
+
+div.principal-board {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin: 0 auto;
+  width: 700px;
+}
+
+div.board {
+  background: linear-gradient(#2a475e, #1b2838);
+}
+
+div.board img {
+  height: 400px;
+  object-fit: cover;
+  width: 200px;
+}
+
+div.board div {
+  color: #66c0f4;
+  text-align: center;
+}
